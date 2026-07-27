@@ -1,0 +1,23 @@
+# 鍵は絶対にコミットしない
+.env
+.env.local
+*.env.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ダッシュボード生成物・デプロイ痕跡
+kpi_dashboard_site/
+kpi_data_*.json
+kpi_manual_*.json
+index.html
+DEPLOY_FAILED.flag
+
+# OS
+.DS_Store
+
+# cronログ
+logs/
